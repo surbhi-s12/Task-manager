@@ -1,0 +1,148 @@
+<changelist name="Changes" date="1768151469925" recycled="false">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/shelved.patch" />
+  <option name="DESCRIPTION" value="Changes" />
+  <binary>
+    <option name="AFTER_PATH" value="windows/runner/resources/app_icon.ico" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/app_icon.ico" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/app_icon_16.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/app_icon_32.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/app_icon_64.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/app_icon_128.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/app_icon_256.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/app_icon_512.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/app_icon_1024.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="web/favicon.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/favicon.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="android/app/src/main/res/mipmap-hdpi/ic_launcher.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/ic_launcher.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="android/app/src/main/res/mipmap-mdpi/ic_launcher.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/ic_launcher1.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="android/app/src/main/res/mipmap-xhdpi/ic_launcher.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/ic_launcher2.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/ic_launcher3.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/ic_launcher4.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="web/icons/Icon-192.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-192.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="web/icons/Icon-512.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-512.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-20x20@1x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-20x20@2x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-20x20@3x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-29x29@1x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-29x29@2x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-29x29@3x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-40x40@1x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-40x40@2x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-40x40@3x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-60x60@2x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-60x60@3x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-76x76@1x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-76x76@2x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-83.5x83.5@2x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-App-1024x1024@1x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="web/icons/Icon-maskable-192.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-maskable-192.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="web/icons/Icon-maskable-512.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/Icon-maskable-512.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/LaunchImage.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/LaunchImage@2x.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/LaunchImage@3x.png" />
+  </binary>
+</changelist>
